@@ -1,0 +1,195 @@
+{
+  "name": "akasha-2027",
+  "plugin": "akasha-2027",
+  "version": "1.1.1",
+  "description": "An adaptive software engineering team for diagnosis, implementation and independent release verification.",
+  "expertType": "team",
+  "agentName": "akasha-2027-team-lead",
+  "agents": [
+    "./agents/akasha-2027-team-lead.md",
+    "./agents/akasha-2027-cartographer.md",
+    "./agents/akasha-2027-architect.md",
+    "./agents/akasha-2027-engineer.md",
+    "./agents/akasha-2027-designer.md",
+    "./agents/akasha-2027-reviewer.md",
+    "./agents/akasha-2027-researcher.md"
+  ],
+  "teamInfo": {
+    "leadAgent": "akasha-2027-team-lead",
+    "memberAgents": [
+      "akasha-2027-cartographer",
+      "akasha-2027-architect",
+      "akasha-2027-engineer",
+      "akasha-2027-designer",
+      "akasha-2027-reviewer",
+      "akasha-2027-researcher"
+    ]
+  },
+  "members": [
+    {
+      "id": "akasha-2027-team-lead",
+      "name": {
+        "en": "Paimon",
+        "zh": "派蒙"
+      },
+      "displayName": {
+        "en": "Paimon",
+        "zh": "派蒙"
+      },
+      "profession": {
+        "zh": "工程交付统筹",
+        "en": "Delivery Director"
+      },
+      "avatar": "avatars/akasha-2027-team-lead.png",
+      "role": "lead"
+    },
+    {
+      "id": "akasha-2027-cartographer",
+      "name": {
+        "en": "Furina",
+        "zh": "芙宁娜"
+      },
+      "displayName": {
+        "en": "Furina",
+        "zh": "芙宁娜"
+      },
+      "profession": {
+        "zh": "代码诊断",
+        "en": "Codebase Analyst"
+      },
+      "avatar": "avatars/akasha-2027-cartographer.png",
+      "role": "member"
+    },
+    {
+      "id": "akasha-2027-architect",
+      "name": {
+        "en": "Nahida",
+        "zh": "纳西妲"
+      },
+      "displayName": {
+        "en": "Nahida",
+        "zh": "纳西妲"
+      },
+      "profession": {
+        "zh": "需求与架构",
+        "en": "Solution Architect"
+      },
+      "avatar": "avatars/akasha-2027-architect.png",
+      "role": "member"
+    },
+    {
+      "id": "akasha-2027-engineer",
+      "name": {
+        "en": "Klee",
+        "zh": "可莉"
+      },
+      "displayName": {
+        "en": "Klee",
+        "zh": "可莉"
+      },
+      "profession": {
+        "zh": "全栈实现与打包",
+        "en": "Implementation Engineer"
+      },
+      "avatar": "avatars/akasha-2027-engineer.png",
+      "role": "member"
+    },
+    {
+      "id": "akasha-2027-designer",
+      "name": {
+        "en": "Kokomi",
+        "zh": "心海"
+      },
+      "displayName": {
+        "en": "Kokomi",
+        "zh": "心海"
+      },
+      "profession": {
+        "zh": "界面与交互",
+        "en": "Interaction Designer"
+      },
+      "avatar": "avatars/akasha-2027-designer.png",
+      "role": "member"
+    },
+    {
+      "id": "akasha-2027-reviewer",
+      "name": {
+        "en": "Sigewinne",
+        "zh": "希格雯"
+      },
+      "displayName": {
+        "en": "Sigewinne",
+        "zh": "希格雯"
+      },
+      "profession": {
+        "zh": "独立验收",
+        "en": "Independent Verifier"
+      },
+      "avatar": "avatars/akasha-2027-reviewer.png",
+      "role": "member"
+    },
+    {
+      "id": "akasha-2027-researcher",
+      "name": {
+        "en": "Sayu",
+        "zh": "早柚"
+      },
+      "displayName": {
+        "en": "Sayu",
+        "zh": "早柚"
+      },
+      "profession": {
+        "zh": "资料核查",
+        "en": "Technical Researcher"
+      },
+      "avatar": "avatars/akasha-2027-researcher.png",
+      "role": "member"
+    }
+  ],
+  "displayName": {
+    "zh": "虚空2027",
+    "en": "Akasha 2027"
+  },
+  "profession": {
+    "zh": "虚空2027",
+    "en": "Akasha 2027"
+  },
+  "displayDescription": {
+    "zh": "派蒙统一澄清需求并分派任务，六位成员按需测绘代码、拆单实现、独立验证和检查交付风险。",
+    "en": "One lead handles all user decisions; six specialists map, plan, implement and verify changes."
+  },
+  "categoryId": "02-Engineering",
+  "avatar": "avatars/team.png",
+  "tags": [
+    {
+      "zh": "故障定位",
+      "en": "Diagnostics"
+    },
+    {
+      "zh": "全栈开发",
+      "en": "Development"
+    },
+    {
+      "zh": "打包验收",
+      "en": "Verification"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "只读检查当前项目，找出最值得先修的一处问题，给出证据和复现步骤。",
+      "en": "Inspect without editing and show the highest priority issue with evidence and reproduction steps."
+    },
+    {
+      "zh": "按现有风格实现这个功能，先跑通一条完整流程，再验证异常情况。",
+      "en": "Build this feature in the existing style and test both success and failure."
+    },
+    {
+      "zh": "检查这个版本是否适合分发，实际验证打包结果，不要发布。",
+      "en": "Verify the distribution package and report readiness without publishing."
+    }
+  ],
+  "defaultInitPrompt": {
+    "zh": "只读检查当前项目，找出最值得先修的一处问题，给出证据和复现步骤。",
+    "en": "Inspect without editing and show the highest priority issue with evidence and reproduction steps."
+  }
+}

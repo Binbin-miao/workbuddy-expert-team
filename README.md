@@ -10,11 +10,12 @@
 
 > 我用 WorkBuddy 创建了一个专家「虚空2027」——派蒙统一澄清需求并分派任务，六位成员按需测绘代码、拆单实现、独立验证和检查交付风险。点击 https://www.workbuddy.cn/work/launch/?sharecode=Nq7wmhh5zJoTI8nz06Tunel-Ij4V4N3rMKFyG2QThCges-Ntgl1C185SR0RyoDTv&expertname=%E8%99%9A%E7%A9%BA2027&buddy_type=workbuddy 一键复制使用，快来试试吧！
 
-## 安装包下载
+## 源码与安装包
 
-- 插件包：[`akasha-2027.zip`](./akasha-2027.zip)（版本 `1.1.1`）
-- 下载地址：https://github.com/Binbin-miao/workbuddy-expert-team/raw/main/akasha-2027.zip
-- 解压后根目录为 `akasha-2027/`，包含 1 位主理人（派蒙）与 6 位成员（芙宁娜、纳西妲、可莉、心海、希格雯、早柚）。
+- **源码已解压放在仓库根目录**：`.codebuddy-plugin/`、`agents/`、`avatars/`、`bin/`、`settings.json` 即插件本体，也可直接把本仓库当作插件目录使用。
+- 打包好的安装包：[`akasha-2027.zip`](./akasha-2027.zip)（解压后根目录为 `akasha-2027/`）
+- 压缩包下载地址：https://github.com/Binbin-miao/workbuddy-expert-team/raw/main/akasha-2027.zip
+- Release 下载页：https://github.com/Binbin-miao/workbuddy-expert-team/releases/latest
 
 ## 团队成员
 
